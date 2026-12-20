@@ -1,8 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emberr-app/Emberr/main/.github/assets/readme-preview-dark.png">
-  <img src="https://raw.githubusercontent.com/emberr-app/Emberr/main/.github/assets/readme-preview-light.png" width="100%" alt="Emberr on a laptop and a phone" />
-</picture>
+<img src="https://raw.githubusercontent.com/emberr-app/Emberr/main/.github/assets/org-readme-banner.png" width="100%" alt="Emberr: notes, tasks and a calendar that stay on your device" />
 
-👉 **[Get Emberr](https://github.com/emberr-app/Emberr/releases/latest)** · **[Source code](https://github.com/emberr-app/Emberr)** · **[Report a bug](https://github.com/emberr-app/Emberr/issues)**
+Keep your notes, tasks and calendar in one calm, private place with Emberr! It works offline, keeps your data on your device, and is 100% open source.
 
-Emberr is in beta. Feedback is very welcome!
+[Website](https://emberr.app) · [Download](https://emberr.app/download) · [Contribute](https://github.com/emberr-app/Emberr/blob/main/CONTRIBUTING.md) · [What's New](https://emberr.app/whats-new) · [Donate](https://emberr.app/donate)
